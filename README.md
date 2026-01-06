@@ -1,6 +1,7 @@
 # Adopet API - Estudo de Exceções em Java
 
 Este projeto é uma API Rest para a aplicação Adopet, desenvolvida com o objetivo principal de estudar o tratamento de exceções em Java e Spring Boot. O projeto abrange desde conceitos básicos da linguagem até implementações avançadas de tratamento global em uma aplicação web.
+Projeto feito em guia com curso da Alura.
 
 ## 📚 Tópicos Cobertos
 
